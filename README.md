@@ -82,6 +82,12 @@
 
 ## 📊 GitHub Stats
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="sushil35278's GitHub profile" src="dark_mode.svg" />
+</picture>
+
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sushil35278&theme=tokyonight" width="100%"/>
 </p>
